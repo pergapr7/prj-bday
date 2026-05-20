@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Light a candle for PRJ's birthday" />
+    <title>Happy Birthday — PRJ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-glow" aria-hidden="true"></div>
+    <main class="stage">
+      <header class="hero">
+        <p class="eyebrow">You are invited to celebrate</p>
+        <h1 class="title">Happy Birthday, <span class="name">PRJ</span></h1>
+        <p class="sub">
+          Light the first candle and the cake starts spinning — catch the rest
+          while it turns. When every flame is lit, the party begins.
+        </p>
+      </header>
+
+      <section class="cake-area">
+        <div class="cake-wrap" id="cakeWrap">
+          <div class="cake-spinner" id="cakeSpinner">
+            <div class="plate" aria-hidden="true"></div>
+            <div class="cake" role="img" aria-label="Birthday cake with candles">
+              <div class="frosting-top" aria-hidden="true">
+                <div class="frosting-drip frosting-drip--left" aria-hidden="true"></div>
+                <div class="frosting-drip frosting-drip--right" aria-hidden="true"></div>
+                <div class="candles-row" id="candlesRow" aria-label="Candles"></div>
+              </div>
+              <div class="layer layer--top" aria-hidden="true"></div>
+              <div class="layer layer--mid" aria-hidden="true"></div>
+              <div class="layer layer--bottom" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="hint" id="statusHint">Light the candles for PRJ</p>
+
+        <div class="controls" id="controls">
+          <button
+            type="button"
+            class="control-btn control-btn--music is-on"
+            id="btnMusic"
+            aria-label="Music on"
+            aria-pressed="true"
+            title="Music on"
+          >
+            <svg class="control-icon icon-music-on" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6zm-2 14a2 2 0 1 1-2-2 2 2 0 0 1 2 2zm8 0a2 2 0 1 1-2-2 2 2 0 0 1 2 2z"
+              />
+            </svg>
+            <svg class="control-icon icon-music-off" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4.27 3 3 4.27l3.73 3.73A4 4 0 0 0 10 17v2.55A4 4 0 1 0 12 23v-8.73L19.73 21 21 19.73 4.27 3zM14 7h2.73L14 4.27V7zm0 10.55A4 4 0 0 0 12 15v-2.55L14 14.45V17.55zM18 9h-2V7h2v2zm0 4h-2v-2h2v2z"
+              />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="control-btn control-btn--stop"
+            id="btnStop"
+            aria-label="Stop spinning"
+            title="Stop"
+          >
+            <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6" y="6" width="12" height="12" rx="1.5" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="control-btn control-btn--restart"
+            id="btnRestart"
+            aria-label="Restart"
+            title="Restart"
+          >
+            <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 4V1L8 5l4 4V6c3.31 0 6 2.69 6 6 0 1.01-.25 1.97-.7 2.8l1.46 1.46A7.93 7.93 0 0 0 20 12c0-4.42-3.58-8-8-8zm0 14c-3.31 0-6-2.69-6-6 0-1.01.25-1.97.7-2.8L5.24 9.74A7.93 7.93 0 0 0 4 12c0 4.42 3.58 8 8 8v3l4-4-4-4v3z"
+              />
+            </svg>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <div class="confetti-layer" id="confetti" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
